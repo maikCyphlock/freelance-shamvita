@@ -1,0 +1,6 @@
+[submodule "Templates/repuestos-gomez"]
+	path = Templates/repuestos-gomez
+	url = https://github.com/Josemigg16/repuestos-gomez
+[submodule "Templates/dental-gomez"]
+	path = Templates/dental-gomez
+	url = https://github.com/Josemigg16/dental-gomez
